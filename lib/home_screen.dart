@@ -100,12 +100,30 @@ class _HomeScreenState extends State<HomeScreen> {
                     ),
                   ),
                 ),
-          ElevatedButton(
-            onPressed: () {
-              detectObject();
-            },
-            child: Text('Detect Object'),
-          ),
+              SizedBox(height: 50,),
+                Text('Press the button to detect objects in the image' , style: TextStyle(fontSize: 16, fontWeight: FontWeight.w500)),
+                SizedBox(height: 50,),
+         Center(
+           child: ElevatedButton.icon(
+             onPressed: () {
+               detectObject();
+             },
+             icon: Icon(Icons.center_focus_strong, color: Colors.white),
+             label: Text(
+               'Detect Object',
+               style: TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: Colors.white),
+             ),
+             style: ElevatedButton.styleFrom(
+               padding: EdgeInsets.symmetric(horizontal: 22, vertical: 14),
+               backgroundColor: Colors.deepPurple,
+               elevation: 5,
+               shape: RoundedRectangleBorder(
+                 borderRadius: BorderRadius.circular(12),
+               ),
+             ),
+           ),
+         )
+
         ],
       ),
     );
